@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Professional portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10182c"/>
+      <stop offset="100%" stop-color="#0a1020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c9cff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b7cff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <circle cx="470" cy="180" r="180" fill="url(#glow)"/>
+  <circle cx="150" cy="620" r="160" fill="#7c9cff" fill-opacity="0.08"/>
+  <rect x="88" y="96" width="464" height="608" rx="28" fill="#121b31" stroke="#2a3658"/>
+  <circle cx="320" cy="310" r="92" fill="#1b2744" stroke="#7c9cff" stroke-opacity="0.55"/>
+  <path d="M176 620c18-92 78-148 144-148s126 56 144 148" fill="#1b2744" stroke="#7c9cff" stroke-opacity="0.35"/>
+  <text x="320" y="720" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f4f7ff">MSY</text>
+  <text x="320" y="752" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#9aa8c7">Replace with a professional portrait</text>
+</svg>
