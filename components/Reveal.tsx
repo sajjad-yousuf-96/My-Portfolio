@@ -2,14 +2,18 @@
 
 import { useEffect, useRef } from "react";
 
+type Direction = "up" | "left" | "right" | "scale";
+
 export function Reveal({
   children,
   className = "",
   delay = 0,
+  direction = "up",
 }: {
   children: React.ReactNode;
   className?: string;
   delay?: number;
+  direction?: Direction;
 }) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -30,7 +34,7 @@ export function Reveal({
           observer.unobserve(node);
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+      { threshold: 0.12, rootMargin: "0px 0px -48px 0px" },
     );
 
     observer.observe(node);
@@ -38,7 +42,11 @@ export function Reveal({
   }, []);
 
   return (
-    <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>
+    <div
+      ref={ref}
+      className={`reveal reveal-${direction} ${className}`}
+      style={{ transitionDelay: `${delay}ms` }}
+    >
       {children}
     </div>
   );

@@ -6,7 +6,7 @@ import { ServiceIcon } from "./Icons";
 
 export function Services() {
   return (
-    <section id="expertise" className="scroll-mt-24 border-b border-line py-20 md:py-28">
+    <section id="expertise" className="section-glow scroll-mt-24 border-b border-line py-20 md:py-28">
       <Container>
         <Reveal>
           <SectionHeading
@@ -17,13 +17,15 @@ export function Services() {
         </Reveal>
         <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service, index) => (
-            <Reveal key={service.id} delay={index * 60}>
-              <article className="group h-full rounded-2xl border border-line bg-bg-card p-6 transition-colors hover:border-accent/40">
+            <Reveal key={service.id} delay={index * 70} direction="scale">
+              <article className="card-lift group h-full rounded-2xl border border-line bg-bg-card p-6">
                 <div className="flex items-center justify-between">
-                  <span className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-accent-soft">
+                  <span className="icon-bob grid h-10 w-10 place-items-center rounded-xl border border-line bg-accent-soft">
                     <ServiceIcon name={service.icon} />
                   </span>
-                  <span className="text-xs tracking-[0.18em] text-muted">0{index + 1}</span>
+                  <span className="text-xs tracking-[0.18em] text-muted transition-colors group-hover:text-accent">
+                    0{index + 1}
+                  </span>
                 </div>
                 <h3 className="mt-5 text-lg font-semibold text-text">{service.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-muted">{service.description}</p>

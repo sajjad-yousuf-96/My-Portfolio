@@ -12,7 +12,7 @@ export default function NotFound() {
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <Link
           href="/"
-          className="inline-flex justify-center rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-[#07101f]"
+          className="inline-flex justify-center rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-on-accent"
         >
           Back to home
         </Link>

@@ -17,12 +17,12 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#070b14",
-          color: "#f4f7ff",
+          background: "#f3fbfd",
+          color: "#0b1f24",
           padding: "72px",
         }}
       >
-        <div style={{ display: "flex", fontSize: 22, letterSpacing: 4, color: "#7c9cff" }}>MSY</div>
+        <div style={{ display: "flex", fontSize: 22, letterSpacing: 4, color: "#0891b2" }}>MSY</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 58, lineHeight: 1.1, maxWidth: 900 }}>
             {site.headline}
@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
               display: "flex",
               marginTop: 24,
               fontSize: 24,
-              color: "#9aa8c7",
+              color: "#4d6d75",
               maxWidth: 820,
             }}
           >

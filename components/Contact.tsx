@@ -4,6 +4,7 @@ import { FormEvent, useState } from "react";
 import { Code2, Globe, Mail, MessageCircle } from "lucide-react";
 import { site } from "@/content/site";
 import { Container } from "./Container";
+import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -76,36 +77,40 @@ export function Contact() {
 
   const channels = [
     { label: "Email", href: `mailto:${site.contact.email}`, value: site.contact.email, icon: Mail },
-    { label: "LinkedIn", href: site.contact.linkedin, value: "Professional profile", icon: Globe },
-    { label: "GitHub", href: site.contact.github, value: "Code and repositories", icon: Code2 },
-    { label: "WhatsApp", href: site.contact.whatsapp, value: "Project inquiries", icon: MessageCircle },
+    { label: "LinkedIn", href: site.contact.linkedin, value: "muhammad-sajjad-yousuf", icon: Globe },
+    { label: "GitHub", href: site.contact.github, value: "sajjad-yousuf-96", icon: Code2 },
+    { label: "WhatsApp", href: site.contact.whatsapp, value: site.contact.phone, icon: MessageCircle },
   ];
 
   return (
-    <section id="contact" className="scroll-mt-24 py-20 md:py-28">
+    <section id="contact" className="section-glow scroll-mt-24 py-20 md:py-28">
       <Container>
-        <SectionHeading
-          eyebrow="Contact"
-          title="Have a Business Challenge? Let's Solve It."
-          description="Project inquiries, freelance work, consulting and agency partnerships are welcome. Replace the contact placeholders in content/site.ts with your live details."
-        />
+        <Reveal>
+          <SectionHeading
+            eyebrow="Contact"
+            title="Have a Business Challenge? Let's Solve It."
+            description="Project inquiries, freelance work, consulting and agency partnerships are welcome. Based in Karachi, working with local and international teams."
+          />
+        </Reveal>
         <div className="mt-12 grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="space-y-4">
-            {channels.map((channel) => (
-              <a
-                key={channel.label}
-                href={channel.href}
-                className="flex items-start gap-3 rounded-2xl border border-line bg-bg-card p-4 transition-colors hover:border-accent/40"
-              >
-                <channel.icon className="mt-0.5 h-5 w-5 text-accent" aria-hidden />
-                <span>
-                  <span className="block text-sm font-medium text-text">{channel.label}</span>
-                  <span className="mt-1 block text-sm text-muted">{channel.value}</span>
-                </span>
-              </a>
+            {channels.map((channel, index) => (
+              <Reveal key={channel.label} delay={index * 70} direction="left">
+                <a
+                  href={channel.href}
+                  className="card-lift flex items-start gap-3 rounded-2xl border border-line bg-bg-card p-4"
+                >
+                  <channel.icon className="mt-0.5 h-5 w-5 text-accent" aria-hidden />
+                  <span>
+                    <span className="block text-sm font-medium text-text">{channel.label}</span>
+                    <span className="mt-1 block text-sm text-muted">{channel.value}</span>
+                  </span>
+                </a>
+              </Reveal>
             ))}
           </div>
 
+          <Reveal direction="right" delay={120}>
           <form
             onSubmit={onSubmit}
             className="rounded-2xl border border-line bg-bg-card p-6 sm:p-8"
@@ -122,7 +127,7 @@ export function Contact() {
                   name="name"
                   autoComplete="name"
                   required
-                  className="mt-1.5 w-full rounded-xl border border-line bg-[#070b14] px-3 py-2.5 text-text outline-none ring-accent/40 focus:ring-2"
+                  className="field-anim mt-1.5 w-full rounded-xl border border-line bg-bg px-3 py-2.5 text-text outline-none"
                 />
               </label>
               <label className="block text-sm">
@@ -132,7 +137,7 @@ export function Contact() {
                   type="email"
                   autoComplete="email"
                   required
-                  className="mt-1.5 w-full rounded-xl border border-line bg-[#070b14] px-3 py-2.5 text-text outline-none ring-accent/40 focus:ring-2"
+                  className="field-anim mt-1.5 w-full rounded-xl border border-line bg-bg px-3 py-2.5 text-text outline-none"
                 />
               </label>
             </div>
@@ -141,7 +146,7 @@ export function Contact() {
               <input
                 name="subject"
                 required
-                className="mt-1.5 w-full rounded-xl border border-line bg-[#070b14] px-3 py-2.5 text-text outline-none ring-accent/40 focus:ring-2"
+                className="field-anim mt-1.5 w-full rounded-xl border border-line bg-bg px-3 py-2.5 text-text outline-none"
               />
             </label>
             <label className="mt-4 block text-sm">
@@ -150,13 +155,13 @@ export function Contact() {
                 name="message"
                 rows={5}
                 required
-                className="mt-1.5 w-full resize-y rounded-xl border border-line bg-[#070b14] px-3 py-2.5 text-text outline-none ring-accent/40 focus:ring-2"
+                className="field-anim mt-1.5 w-full resize-y rounded-xl border border-line bg-bg px-3 py-2.5 text-text outline-none"
               />
             </label>
             <button
               type="submit"
               disabled={status === "sending"}
-              className="mt-6 w-full rounded-full bg-accent px-5 py-3 text-sm font-semibold text-[#07101f] transition-opacity hover:opacity-90 disabled:opacity-60"
+              className="btn-glow mt-6 w-full rounded-full bg-accent px-5 py-3 text-sm font-semibold text-on-accent disabled:opacity-60"
             >
               {status === "sending" ? "Sending…" : "Send project inquiry"}
             </button>
@@ -171,6 +176,7 @@ export function Contact() {
               </p>
             ) : null}
           </form>
+          </Reveal>
         </div>
       </Container>
     </section>

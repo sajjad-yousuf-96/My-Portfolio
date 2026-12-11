@@ -2,8 +2,9 @@ export const site = {
   name: "Muhammad Sajjad Yousuf",
   shortName: "MSY",
   title:
-    "Odoo Software Engineer | Python Developer | Business Automation Specialist",
-  experience: "3+ years of practical Odoo development experience",
+    "Senior Odoo Software Engineer | Odoo Implementer | Python Developer",
+  experience: "4+ years of practical Odoo development and ERP implementation experience",
+  location: "Karachi, Pakistan",
   headline: "I Build Business Systems That Work Smarter.",
   intro:
     "Specializing in Odoo ERP development, Python engineering, API integrations and business automation. I help businesses streamline operations, connect systems and build solutions that scale.",
@@ -13,8 +14,8 @@ export const site = {
   locale: "en_US",
   cvPath: "/cv.pdf",
   portrait: {
-    src: "/images/portrait.svg",
-    alt: "Professional portrait placeholder for Muhammad Sajjad Yousuf",
+    src: "/images/portrait.jpg",
+    alt: "Muhammad Sajjad Yousuf, Senior Odoo Software Engineer",
   },
   ctas: {
     primary: { label: "Let's Work Together", href: "/#contact" },
@@ -24,16 +25,18 @@ export const site = {
   tags: ["Odoo", "Python", "PostgreSQL", "REST APIs", "Automation"],
   nav: [
     { label: "About", href: "/#about" },
+    { label: "Experience", href: "/#experience" },
     { label: "Expertise", href: "/#expertise" },
     { label: "Work", href: "/#work" },
     { label: "Process", href: "/#process" },
     { label: "Contact", href: "/#contact" },
   ],
   contact: {
-    email: "your.email@example.com",
-    linkedin: "https://www.linkedin.com/in/your-profile",
-    github: "https://github.com/your-username",
-    whatsapp: "https://wa.me/0000000000",
+    email: "sajjad.yousuf.96@gmail.com",
+    phone: "+923312335513",
+    linkedin: "https://www.linkedin.com/in/muhammad-sajjad-yousuf-2925a117/",
+    github: "https://github.com/sajjad-yousuf-96",
+    whatsapp: "https://wa.me/923312335513",
     form: {
       /**
        * "mailto" works with no backend.
@@ -48,25 +51,76 @@ export const site = {
 export const about = {
   heading: "Engineering Solutions Beyond Code.",
   paragraphs: [
-    "I am a software engineer focused on Odoo ERP development, Python backend engineering and business automation. With 3+ years of practical Odoo experience, I work with businesses and implementation teams that need systems that reflect how they actually operate — not generic templates that create more friction.",
-    "My work covers ERP implementation and customization, workflow design, API and third-party integrations, and the technical problem-solving that keeps operations moving. I treat every engagement as a business problem first: understand the process, map the constraints, then design software that fits.",
-    "That combination — ERP depth, Python engineering and clear client communication — is how I help international businesses, SMEs and agencies ship reliable systems without unnecessary complexity.",
+    "I am a Senior Odoo Software Engineer based in Karachi, with over 4 years of experience in ERP implementation, custom module development and requirements analysis. I translate complex business needs into technical solutions and work with clients and cross-functional teams through delivery, training and support.",
+    "My work covers Odoo implementation and customization, workflow design, Python backend engineering, and post-implementation troubleshooting. I treat every engagement as a business problem first: understand the process, map the constraints, then design software that fits.",
+    "That combination — ERP depth, structured requirements analysis and clear client communication — is how I help international businesses, SMEs and agencies ship reliable systems without unnecessary complexity.",
   ],
   points: [
     {
-      title: "Business-first engineering",
-      text: "Requirements, process mapping and operational constraints come before code.",
+      title: "Requirements and process mapping",
+      text: "Stakeholder analysis, system specifications and operational constraints come before code.",
     },
     {
       title: "ERP implementation depth",
-      text: "Customization, troubleshooting and structured delivery across Odoo modules.",
+      text: "Custom modules, live-system troubleshooting and structured delivery across Odoo projects.",
     },
     {
-      title: "Integration-ready systems",
-      text: "APIs, payment flows and third-party tools connected into a coherent stack.",
+      title: "Client communication and training",
+      text: "Technical point of contact for teams and end users, including post-implementation support.",
     },
   ],
 };
+
+export const experience = [
+  {
+    role: "Senior Odoo Software Engineer",
+    company: "A.A Logics Pvt Ltd",
+    place: "Karachi",
+    period: "07/2025 – Present",
+    points: [
+      "Requirements analysis and project coordination for EDHI Foundation across Pakistan, the US and the UK, aligning stakeholder needs with Odoo capabilities.",
+      "Technical point of contact for cross-border clients, translating business requirements into specifications and coordinating implementation with the development team.",
+      "Conceptualized, developed and launched a coffee shop management application from initial requirements through deployment.",
+    ],
+  },
+  {
+    role: "Junior Odoo Software Engineer",
+    company: "Excelroot Technology Sdn Bhd",
+    place: "Malaysia",
+    period: "10/2023 – 05/2025",
+    points: [
+      "Collaborated with cross-functional teams to analyze project requirements and deliver milestones on schedule.",
+      "Engineered and maintained features for client-facing Odoo web applications.",
+      "Provided post-implementation troubleshooting and enhancements for live Odoo deployments.",
+    ],
+  },
+  {
+    role: "Odoo Software Engineer",
+    company: "AL HADI TECH",
+    place: "Islamabad",
+    period: "03/2022 – 09/2023",
+    points: [
+      "Assessed business processes and built custom Odoo modules for client-specific operational requirements.",
+      "Developed web applications on the Odoo framework, mapping business logic to system design and data structures.",
+      "Contributed to code reviews and solution design discussions against coding standards and best practices.",
+    ],
+  },
+] as const;
+
+export const education = [
+  {
+    school: "SZABIST",
+    credential: "MS, Computer Science",
+    place: "Karachi",
+    period: "09/2024 – Present",
+  },
+  {
+    school: "Usman Institute of Technology",
+    credential: "BS, Software Engineering",
+    place: "Karachi",
+    period: "08/2018 – 06/2022",
+  },
+] as const;
 
 export const services = [
   {
@@ -204,19 +258,19 @@ export const projects = [
 export const stack = [
   {
     category: "Backend",
-    items: ["Python", "Odoo", "REST APIs"],
+    items: ["Python", "Odoo", "REST APIs", "Django", "Flask", "FastAPI"],
   },
   {
     category: "Database",
-    items: ["PostgreSQL"],
+    items: ["PostgreSQL", "MySQL"],
   },
   {
     category: "Frontend",
-    items: ["JavaScript", "HTML", "CSS", "React fundamentals"],
+    items: ["HTML", "CSS", "Tailwind CSS"],
   },
   {
     category: "ERP",
-    items: ["Odoo CRM", "Accounting", "Sales", "Inventory", "HR"],
+    items: ["Odoo CRM", "Accounting", "Sales", "Inventory", "HR", "Payroll"],
   },
   {
     category: "Integrations",
@@ -254,7 +308,7 @@ export const process = [
 export const reasons = [
   {
     title: "Practical ERP experience",
-    text: "Hands-on Odoo development across customization, integrations and support — not only theory or training projects.",
+    text: "Over 4 years of hands-on Odoo development across implementation, custom modules, integrations and support.",
   },
   {
     title: "Business-focused problem solving",

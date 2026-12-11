@@ -81,7 +81,7 @@ export default async function ProjectPage({
 
         <a
           href="/#contact"
-          className="mt-8 inline-flex rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-[#07101f]"
+          className="mt-8 inline-flex rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-on-accent"
         >
           Discuss a similar project
         </a>

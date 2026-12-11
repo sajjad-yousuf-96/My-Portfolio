@@ -18,8 +18,12 @@ export function Projects() {
         </Reveal>
         <div className="mt-12 grid gap-5 lg:grid-cols-2">
           {projects.map((project, index) => (
-            <Reveal key={project.slug} delay={index * 70}>
-              <article className="flex h-full flex-col rounded-2xl border border-line bg-bg-card p-6 transition-colors hover:border-accent/40 sm:p-7">
+            <Reveal
+              key={project.slug}
+              delay={index * 80}
+              direction={index % 2 === 0 ? "left" : "right"}
+            >
+              <article className="card-lift flex h-full flex-col rounded-2xl border border-line bg-bg-card p-6 sm:p-7">
                 <p className="text-xs uppercase tracking-[0.18em] text-accent">{project.industry}</p>
                 <h3 className="mt-3 text-xl font-semibold text-text">{project.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-muted">{project.summary}</p>
@@ -37,7 +41,7 @@ export function Projects() {
                   {project.technologies.map((tech) => (
                     <li
                       key={tech}
-                      className="rounded-full border border-line px-2.5 py-1 text-xs text-muted"
+                      className="tech-chip rounded-full border border-line px-2.5 py-1 text-xs text-muted"
                     >
                       {tech}
                     </li>
@@ -45,7 +49,7 @@ export function Projects() {
                 </ul>
                 <Link
                   href={`/projects/${project.slug}`}
-                  className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
+                  className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-accent transition-transform duration-300 hover:translate-x-1"
                 >
                   View case study
                   <ArrowUpRight className="h-4 w-4" aria-hidden />
